@@ -1,0 +1,11 @@
+.nightMode .description,
+.card.nightMode .description,
+.night-mode .description,
+.card.night-mode .description,
+.night_mode .description,
+.card.night_mode .description {
+  color: #f0f0f0;
+  border-color: rgba(200, 200, 200, 0.5);
+  background: transparent;
+}
+:is(.nightMode,.night-mode,.night_mode) .description .description-corner { color: #bdbdbd; }

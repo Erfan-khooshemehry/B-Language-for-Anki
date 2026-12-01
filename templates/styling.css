@@ -1,0 +1,200 @@
+.card {
+    font-family: arial;
+    font-size: 25px;
+    line-height: 1.5;
+    text-align: center;
+    color: black;
+    background-color: white;
+}
+.example {
+  font-family: arial;
+  font-size: 16px; 
+  line-height: 1.5;
+  color: #5f5f5f;
+  margin-top: 50px;
+  padding: 18px 14px;
+  border-top: 1px solid #b0b0b0;
+  background: #ffffff;
+  border-radius: 0px;
+  line-height: 1.6;/
+  padding-left: 14px;
+}
+.description {
+  position: relative;
+  font-family: "Times New Roman", serif;
+  font-size: 21px;
+  line-height: 1.5;
+  color: black;
+  margin-top: 10px;
+  padding: 14px 24px;
+  border: 1px solid #b0b0b0;
+  border-radius: 4px;
+  background: #ffffff;
+}
+.description .description-corner {
+  position: absolute;
+  color: #6b6b6b;
+  font: 0.7em/1 monospace;
+}
+.description .description-top-left { top: 4px; left: 5px; }
+.description .description-top-right { top: 4px; right: 5px; }
+.description .description-bottom-left { bottom: 4px; left: 5px; }
+.description .description-bottom-right { bottom: 4px; right: 5px; }
+
+pre {
+  background-color: #EEEEEE;
+  color: #black;
+  padding: 5px;
+  border-radius: 5px;
+  overflow-x: auto;
+}
+
+code {
+  font-family: "Courier New", monospace;
+  font-size: 20px;
+}
+/* Dark Mode Support */
+
+.nightMode .example,
+.card.nightMode .example,
+.night-mode .example,
+.card.night-mode .example {
+  color: #bdbdbd;
+  border-top-color: rgba(200, 200, 200, 0.4);
+  background: rgba(255, 255, 255, 0.0);
+}
+
+.nightMode .description,
+.card.nightMode .description,
+.night-mode .description,
+.card.night-mode .description,
+.night_mode .description,
+.card.night_mode .description {
+  color: #f0f0f0;
+  border-color: rgba(200, 200, 200, 0.5);
+  background: transparent;
+}
+:is(.nightMode,.night-mode,.night_mode) .description .description-corner { color: #bdbdbd; }
+
+.nightMode pre,
+.night-mode pre {
+  background-color: #2a2a2a;
+  color: #eaeaea;
+}
+
+.english-zmd {
+  --zmd-line: #929292;
+  --zmd-fill: #f5f5f5;
+  --zmd-code: #f4f4f4;
+  --zmd-error: #a32d24;
+  --zmd-keyword: #972457;
+  --zmd-string: #22604e;
+  --zmd-comment: #596477;
+  margin-block-start: 1.25rem;
+  text-align: start;
+  font-size: 0.76em;
+  line-height: 1.55;
+  min-width: 0;
+  max-width: 100%;
+  isolation: isolate;
+}
+:is(.nightMode,.night-mode,.night_mode) .english-zmd {
+  --zmd-line: #858585;
+  --zmd-fill: #282828;
+  --zmd-code: #252525;
+  --zmd-error: #ffaaa4;
+  --zmd-keyword: #ffa1c7;
+  --zmd-string: #a2e0c6;
+  --zmd-comment: #afbacd;
+}
+.english-zmd .english-zmd-part + .english-zmd-part { margin-block-start: .85em; }
+.english-zmd .english-zmd-part, .english-zmd .english-zmd-content,
+.english-zmd zero-md, .english-zmd .markdown-body { display: block; min-width: 0; max-width: 100%; }
+.english-zmd details.english-zmd-part:not([open]) > .english-zmd-content { display: none; }
+.english-zmd .english-zmd-label {
+  display: inline-flex;
+  align-items: center;
+  gap: .45em;
+  box-sizing: border-box;
+  max-width: 100%;
+  min-height: 1.75em;
+  border: 1px solid var(--zmd-line);
+  border-radius: .35em;
+  padding: .15em .5em;
+  font-size: .89em;
+  overflow-wrap: anywhere;
+}
+.english-zmd summary.english-zmd-label {
+  min-height: 44px;
+  cursor: pointer;
+  background: var(--zmd-fill);
+  padding: .32em .65em;
+  list-style: none;
+}
+.english-zmd summary.english-zmd-label::-webkit-details-marker { display: none; }
+.english-zmd .english-zmd-arrow::before { content: '▸'; }
+.english-zmd details[open] > summary .english-zmd-arrow::before { content: '▾'; }
+.english-zmd .english-zmd-label + .english-zmd-content:not(:empty) { margin-block-start: .55em; }
+.english-zmd .markdown-body { overflow-wrap: anywhere; }
+.english-zmd .markdown-body > :first-child,
+.english-zmd .markdown-body > style:first-child + * { margin-block-start: 0; }
+.english-zmd .markdown-body > :last-child { margin-block-end: 0; }
+.english-zmd .markdown-body :is(h1,h2,h3,h4,h5,h6) { line-height: 1.28; margin-block-end: .35em; }
+.english-zmd .markdown-body :is(ol,ul) { padding-inline-start: 1.55em; }
+.english-zmd .markdown-body li :is(ol,ul) { margin-block: .18em; }
+.english-zmd .markdown-body blockquote {
+  margin-inline: 0;
+  padding-inline-start: .75em;
+  border-inline-start: 2px solid var(--zmd-line);
+}
+.english-zmd .markdown-body img { max-width: 100%; height: auto; }
+.english-zmd .markdown-body table {
+  display: block;
+  max-width: 100%;
+  overflow: auto;
+  border-collapse: collapse;
+  overflow-wrap: normal;
+}
+.english-zmd .markdown-body :is(th,td) {
+  border: 1px solid var(--zmd-line);
+  min-width: 5.5em;
+  padding: .3em .55em;
+}
+.english-zmd .markdown-body :is(code,pre,mjx-container,.english-zmd-math) {
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+.english-zmd .markdown-body code { font-size: .91em; }
+.english-zmd .markdown-body pre {
+  display: block;
+  box-sizing: border-box;
+  overflow: auto;
+  max-width: 100%;
+  color: inherit;
+  text-align: left;
+  white-space: pre;
+  overflow-wrap: normal;
+  margin-inline: 0;
+  padding: .55em .7em;
+  background: var(--zmd-code);
+}
+.english-zmd .markdown-body mjx-container[display="true"] {
+  overflow: auto hidden;
+  max-width: 100%;
+}
+.english-zmd .markdown-body .markdown-alert { border-inline-start: 3px solid var(--zmd-line); padding-inline-start: .7em; }
+.english-zmd .markdown-body .markdown-alert-title { font-weight: bold; }
+.english-zmd .english-zmd-diagram { overflow: auto; direction: ltr; }
+.english-zmd .english-zmd-diagram-stage { position: absolute; visibility: hidden; inset-inline-start: 0; }
+.english-zmd .english-zmd-error { color: var(--zmd-error); font-size: .9em; }
+.english-zmd .english-zmd-retry {
+  color: inherit;
+  font: inherit;
+  background: transparent;
+  border: 1px solid currentColor;
+  border-radius: .25em;
+  cursor: pointer;
+}
+.english-zmd .markdown-body :is(.hljs-keyword,.hljs-literal,.hljs-selector-tag,.hljs-built_in) { color: var(--zmd-keyword); }
+.english-zmd .markdown-body :is(.hljs-string,.hljs-number,.hljs-attr) { color: var(--zmd-string); }
+.english-zmd .markdown-body :is(.hljs-comment,.hljs-meta,.hljs-quote) { color: var(--zmd-comment); }

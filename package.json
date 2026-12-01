@@ -1,0 +1,25 @@
+{
+  "name": "anki-english-markdown",
+  "private": true,
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "build": "node renderer/build.mjs"
+  },
+  "dependencies": {
+    "dompurify": "3.5.0",
+    "esbuild": "0.28.1",
+    "highlight.js": "11.12.0",
+    "marked": "18.4.0",
+    "marked-alert": "2.1.2",
+    "marked-base-url": "1.1.11",
+    "marked-gfm-heading-id": "4.1.4",
+    "marked-highlight": "2.2.4",
+    "mermaid": "12.4.0",
+    "zero-md": "3.1.9"
+  },
+  "devDependencies": {
+    "mathjax": "3.2.2"
+  }
+}

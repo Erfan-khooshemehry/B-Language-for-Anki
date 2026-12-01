@@ -1,0 +1,21 @@
+.description {
+  position: relative;
+  font-family: "Times New Roman", serif;
+  font-size: 21px;
+  line-height: 1.5;
+  color: black;
+  margin-top: 10px;
+  padding: 14px 24px;
+  border: 1px solid #b0b0b0;
+  border-radius: 4px;
+  background: #ffffff;
+}
+.description .description-corner {
+  position: absolute;
+  color: #6b6b6b;
+  font: 0.7em/1 monospace;
+}
+.description .description-top-left { top: 4px; left: 5px; }
+.description .description-top-right { top: 4px; right: 5px; }
+.description .description-bottom-left { bottom: 4px; left: 5px; }
+.description .description-bottom-right { bottom: 4px; right: 5px; }

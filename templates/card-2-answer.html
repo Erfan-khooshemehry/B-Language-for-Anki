@@ -1,0 +1,54 @@
+{{FrontSide}}
+
+<hr id=answer>
+
+<br>
+{{tts en_US:Front}}
+{{Front}}
+
+
+{{#Example}}
+<div class="example">{{Example}}</div>
+{{/Example}}
+
+{{#Extra description}}
+<section data-english-zmd-root data-english-zmd-native-math="\(\)">
+  <template data-english-zmd-source><xmp>{{Extra description}}</xmp></template>
+  <script>
+  (() => {
+    const root = document.querySelector('template[data-english-zmd-source]')?.parentElement;
+    if (!root) return;
+    if (window.englishZmd) {
+      window.englishZmd.mount();
+      return;
+    }
+    if (!window.englishZmdLoading) {
+      window.englishZmdLoading = new Promise((resolve, reject) => {
+        const library = document.createElement('script');
+        library.src = '_english-zmd.js';
+        library.onload = () => {
+          library.remove();
+          if (window.englishZmd) resolve();
+          else reject();
+        };
+        library.onerror = () => { library.remove(); reject(); };
+        document.head.append(library);
+      });
+    }
+    window.englishZmdLoading.then(() => window.englishZmd.mount(), () => {
+      window.englishZmdLoading = null;
+      if (!root.isConnected) return;
+      const notice = document.createElement('p');
+      notice.className = 'english-zmd-error';
+      notice.textContent = 'Markdown renderer could not start. Check that _english-zmd.js is in collection.media.';
+      root.classList.add('english-zmd');
+      root.append(notice);
+    });
+  })();
+  </script>
+</section>
+{{/Extra description}}
+<!-- Shared media for Anki deck export:
+<script src="_english-zmd-mermaid.js"></script>
+<img src="_english-zmd-licenses.txt">
+-->
